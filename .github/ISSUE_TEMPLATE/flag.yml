@@ -1,0 +1,22 @@
+name: Submit a signal
+description: Prove you found a flag without revealing it.
+title: "signal"
+labels: ["flag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste a flag here: issues are public. Paste the SHA-256 of `<your-github-username>:<flag>` instead.
+
+        ```
+        printf '%s' 'yourname:HP{...}' | sha256sum          # Linux, Git Bash
+        printf '%s' 'yourname:HP{...}' | shasum -a 256      # macOS
+        ```
+        One proof per line, up to 6 per submission, 10 submissions a day.
+  - type: textarea
+    id: proofs
+    attributes:
+      label: Proofs (64 hex characters each)
+      render: text
+    validations:
+      required: true
