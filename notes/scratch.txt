@@ -1,3 +1,0 @@
-scratch notes, do not publish
-- move the beacon timing into build.py
-- key for later: HP{g1t_n3v3r_f0rg3ts_beb9}
