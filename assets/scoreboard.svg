@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="CTF scoreboard">
+<style>text{font-family:ui-monospace,Consolas,Menlo,monospace}</style>
+<rect width="900" height="150" rx="12" fill="#07090d" stroke="#1f3b2c"/>
+<text x="28" y="40" fill="#39ff88" font-size="18" font-weight="700">$ cat scoreboard.txt</text>
+<text x="872" y="40" fill="#5c7a68" font-size="13" text-anchor="end">updated by the checker on every valid submission</text>
+<text x="28" y="76" fill="#5c7a68" font-size="15" xml:space="preserve">RANK  PLAYER                        SIGNALS   LAST FIND (UTC)</text>
+<text x="28" y="110" fill="#c8ffe0" font-size="15" xml:space="preserve">  --  nobody yet. first blood is open.</text>
+</svg>
